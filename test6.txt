@@ -1,0 +1,10 @@
+connect ana_g -> ioana_t
+@post AnaG "hello world" #hi
+@follow -> ioana_t
+@like ana_g post001
+@status = ACTIF
+@123post user "text" #tag
+@delete post 003 ;
+@tag #
+@message ana_g "hello
+@post ana_g #greet "hello_world"
